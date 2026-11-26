@@ -2,8 +2,6 @@
 
 Analysis notebook for a real-time IoT system that monitors electrical energy and room thermal comfort in an office setting. The notebook imports published Google Sheets data, applies the final DHT11 calibration, runs Mamdani fuzzy inference for energy status and thermal comfort, validates the rule base against 15 test vectors, and exports figures and tables for the final report.
 
-**Author:** Danke Hidayat (J0304211049)  
-**Supervisor:** Ridwan Siskandar  
 **Repository:** https://github.com/dankehidayat/EcoOffice-fuzzy  
 **Firmware:** https://github.com/dankehidayat/Eco-Office
 
@@ -15,7 +13,6 @@ Analysis notebook for a real-time IoT system that monitors electrical energy and
   - Thermal comfort: five temperature sets, three humidity sets, eight rules, MIN implication, MAX aggregation, discrete centroid defuzzification over a 0–10 score grid.
   - Energy status: four categories — Standby (< 0.5 W), Ekonomis (0.5–25 W), Normal (25–65 W), and Boros (>= 65 W, full membership at >= 99 W) — with a power factor bad (< 0.85) gate and an R11 minimum-load gate of >= 25 W and voltage > 0 V.
 - Validation artifacts: 15-vector rule checks, firmware/software equivalence (centroid difference < 1e-6), calibration metrics (MAE 0.63 °C / 1.56%, bias +3.84 °C / -14.18%, R squared 0.828 / 0.964 reported as correlation), and energy summary tables.
-- Exports figures and CSV tables used by the LaTeX, Word, and PowerPoint deliverables.
 
 ## Repository layout
 
